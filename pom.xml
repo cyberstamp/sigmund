@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>dev.cyberstamp.sigmund</groupId>
     <artifactId>sigmund-parent</artifactId>
-    <version>0.0.3-SNAPSHOT</version>
+    <version>0.0.4-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>Sigmund :: Parent</name>
     <description>Sigmund - hybrid PQC signing for Maven artifacts</description>
@@ -35,7 +35,7 @@
         <module>sigmund-resolver-connector</module>
     </modules>
     <properties>
-        <project.build.outputTimestamp>2026-08-21T15:31:12Z</project.build.outputTimestamp>
+        <project.build.outputTimestamp>2026-11-26T21:25:14Z</project.build.outputTimestamp>
         <bouncycastle.version>1.87</bouncycastle.version>
         <sigstore-java.version>2.4.0</sigstore-java.version>
         <!-- The Protobuf runtime sigstore-java's generated classes were built with; the CLI imports
